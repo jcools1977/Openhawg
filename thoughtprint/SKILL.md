@@ -6,6 +6,7 @@ description: >
   unique cognitive rhythm. Zero-cost metacognitive layer that makes all other
   skills work better.
 version: 1.0.0
+author: J. DeVere Cooley
 user-invocable: false
 disable-model-invocation: false
 os:
